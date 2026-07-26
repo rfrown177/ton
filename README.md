@@ -144,6 +144,7 @@ Compile TON binaries with emscripten
   ./fift-func-wasm-build-ubuntu.sh
 ```
 
+
 ### Building TON tonlib library for Android (arm64-v8a, armeabi-v7a, x86, x86-64)
 Install additional system libraries on Ubuntu
 ```bash
@@ -158,6 +159,7 @@ Compile TON tonlib library
   ./build-android-tonlib.sh
 ```
 
+
 ### TON portable binaries
 
 Linux portable binaries are wrapped into AppImages, at the same time MacOS portable binaries are statically linked executables.
@@ -165,4 +167,6 @@ Linux and MacOS binaries are available for both x86-64 and arm64 architectures.
 
 ## Running tests
 
-Tests are executed by running `ctest` in the build directory. See `doc/Tests.md` for more information.
+Tests are executed by running `cte
+st` in the build director
+y. See `doc/Tests.md` for more information.
